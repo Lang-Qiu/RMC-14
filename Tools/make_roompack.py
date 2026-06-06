@@ -27,7 +27,7 @@ class RoomPackBitmap:
     rooms: list
 
 
-def analyze_bitmap(fname, centered = False, offset_x = 0, offset_y = 0):
+def analyze_bitmap(fname: str, centered: bool = False, offset_x: int = 0, offset_y: int = 0) -> RoomPackBitmap:
     image = cv2.imread(fname, cv2.IMREAD_GRAYSCALE)
 
     contours = []
